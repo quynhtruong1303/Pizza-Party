@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Máy Tính Tiền Pizza</string>
+    <string name="pizza_image_label">Hình Ảnh Một Cái Pizza</string>
+    <string name="hint_number">Số Lượng Pizza</string>
+    <string name="total_cost_label">Tổng Giá Tiền:</string>
+    <string name="pizza_size_label">Chọn Kích Cỡ Pizza</string>
+    <string name="topping_label">Chọn Topping</string>
+    <string name="clear_label">Xoá</string>
+    <string name="calculate_label">Tính Giá Tiền</string>
+    <string name="s_size_label">Nhỏ</string>
+    <string name="m_size_label">Vừa</string>
+    <string name="l_size_label">Lớn</string>
+    <string name="xl_size_label">Siêu Lớn</string>
+    <string name="bacon_topping">Thịt Xông Khói</string>
+    <string name="ban_pep_topping">Chuối Tiêu</string>
+    <string name="chicken_topping">Gà Nướng</string>
+    <string name="beef_topping">Bò Băm</string>
+    <string name="mush_topping">Nấm</string>
+    <string name="pep_topping">Pepperoni</string>
+    <string name="cheese_topping">Thêm Phô Mai</string>
+    <string name="default_cost_view">$ 0.00</string>
+</resources>

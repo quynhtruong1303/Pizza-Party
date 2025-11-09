@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <CheckBox
+        android:id="@+id/checkCheeseText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="200dp"
+        android:layout_marginTop="5dp"
+        android:fontFamily="@font/antonio"
+        android:text="@string/cheese_topping"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/checkPepperoniText" />
+
+    <TextView
+        android:id="@+id/appName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:fontFamily="@font/antonio_semibold"
+        android:gravity="center"
+        android:text="@string/app_name"
+        android:textSize="34sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.009" />
+
+    <ImageView
+        android:id="@+id/pizzaImage"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:contentDescription="@string/pizza_image_label"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/appName"
+        app:srcCompat="@drawable/pizza" />
+
+    <EditText
+        android:id="@+id/numPizzaLabel"
+        android:layout_width="314dp"
+        android:layout_height="52dp"
+        android:layout_marginStart="17dp"
+        android:layout_marginTop="10dp"
+        android:autofillHints="numberOfPizza"
+        android:ems="15"
+        android:fontFamily="@font/antonio"
+        android:hint="@string/hint_number"
+        android:inputType="numberDecimal"
+        android:textColorHint="@color/grey"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/pizzaImage" />
+
+    <TextView
+        android:id="@+id/pizzaSizeLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="17dp"
+        android:layout_marginTop="5dp"
+        android:fontFamily="@font/antonio_semibold"
+        android:text="@string/pizza_size_label"
+        android:textSize="24sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/numPizzaLabel" />
+
+    <RadioGroup
+        android:id="@+id/sizeRadioGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="17dp"
+        android:layout_marginTop="5dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/pizzaSizeLabel">
+
+        <RadioButton
+            android:id="@+id/radioSmallText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="0dp"
+            android:layout_marginTop="5dp"
+            android:fontFamily="@font/antonio"
+            android:text="@string/s_size_label"
+            android:textSize="16sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/pizzaSizeLabel" />
+
+        <RadioButton
+            android:id="@+id/radioMediumText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="5dp"
+            android:fontFamily="@font/antonio"
+            android:text="@string/m_size_label"
+            android:textSize="16sp"
+            app:layout_constraintStart_toEndOf="@+id/radioSmallText"
+            app:layout_constraintTop_toBottomOf="@+id/pizzaSizeLabel" />
+
+        <RadioButton
+            android:id="@+id/radioLargeText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="5dp"
+            android:fontFamily="@font/antonio"
+            android:text="@string/l_size_label"
+            android:textSize="16sp"
+            app:layout_constraintStart_toEndOf="@+id/radioMediumText"
+            app:layout_constraintTop_toBottomOf="@+id/pizzaSizeLabel" />
+
+        <RadioButton
+            android:id="@+id/radioExtraLargeText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="5dp"
+            android:fontFamily="@font/antonio"
+            android:text="@string/xl_size_label"
+            android:textSize="16sp"
+            app:layout_constraintStart_toEndOf="@+id/radioLargeText"
+            app:layout_constraintTop_toBottomOf="@+id/pizzaSizeLabel" />
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/toppingLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="17dp"
+        android:layout_marginTop="5dp"
+        android:fontFamily="@font/antonio_semibold"
+        android:text="@string/topping_label"
+        android:textSize="24sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/sizeRadioGroup" />
+
+    <CheckBox
+        android:id="@+id/checkBaconText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="17dp"
+        android:layout_marginTop="5dp"
+        android:fontFamily="@font/antonio"
+        android:text="@string/bacon_topping"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/toppingLabel" />
+
+    <CheckBox
+        android:id="@+id/checkBanPepText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="17dp"
+        android:layout_marginTop="5dp"
+        android:fontFamily="@font/antonio"
+        android:text="@string/ban_pep_topping"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/checkBaconText" />
+
+    <CheckBox
+        android:id="@+id/checkPepperoniText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="200dp"
+        android:layout_marginTop="5dp"
+        android:fontFamily="@font/antonio"
+        android:text="@string/pep_topping"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/checkMushroomText" />
+
+    <CheckBox
+        android:id="@+id/checkChickenText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="5dp"
+        android:fontFamily="@font/antonio"
+        android:text="@string/chicken_topping"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/checkBanPepText" />
+
+    <CheckBox
+        android:id="@+id/checkBeefText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="17dp"
+        android:layout_marginTop="5dp"
+        android:fontFamily="@font/antonio"
+        android:text="@string/beef_topping"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/checkChickenText" />
+
+    <CheckBox
+        android:id="@+id/checkMushroomText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="200dp"
+        android:layout_marginTop="5dp"
+        android:fontFamily="@font/antonio"
+        android:text="@string/mush_topping"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/toppingLabel" />
+
+    <Button
+        android:id="@+id/buttonClearText"
+        android:layout_width="197dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="17dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginEnd="5dp"
+        android:backgroundTint="@color/tomato_red"
+        android:fontFamily="@font/antonio_semibold"
+        android:text="@string/clear_label"
+        android:textSize="16sp"
+        android:onClick="onClickClear"
+        app:layout_constraintEnd_toStartOf="@+id/buttonCalculateText"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/totalCostLabel" />
+
+    <Button
+        android:id="@+id/buttonCalculateText"
+        android:layout_width="197dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginEnd="17dp"
+        android:backgroundTint="@color/tomato_red"
+        android:fontFamily="@font/antonio_semibold"
+        android:text="@string/calculate_label"
+        android:textSize="16sp"
+        android:onClick="onClickCalculate"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/buttonClearText"
+        app:layout_constraintTop_toBottomOf="@+id/totalCostLabel" />
+
+    <TextView
+        android:id="@+id/totalCostLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="17dp"
+        android:layout_marginTop="15dp"
+        android:fontFamily="@font/antonio_semibold"
+        android:text="@string/total_cost_label"
+        android:textSize="24sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/checkBeefText" />
+
+    <TextView
+        android:id="@+id/costDisplayView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="15dp"
+        android:fontFamily="@font/antonio_semibold"
+        android:text="@string/default_cost_view"
+        android:textSize="24sp"
+        app:layout_constraintStart_toEndOf="@+id/totalCostLabel"
+        app:layout_constraintTop_toBottomOf="@+id/checkBeefText" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

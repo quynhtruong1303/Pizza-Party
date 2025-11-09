@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Pizza Cost Calculator</string>
+    <string name="pizza_image_label">Image of a Pizza</string>
+    <string name="hint_number">Number of Pizzas</string>
+    <string name="total_cost_label">Total Cost:</string>
+    <string name="pizza_size_label">Select Pizza Size</string>
+    <string name="topping_label">Select Topping(s)</string>
+    <string name="clear_label">Clear</string>
+    <string name="calculate_label">Calculate Cost</string>
+    <string name="s_size_label">Small</string>
+    <string name="m_size_label">Medium</string>
+    <string name="l_size_label">Large</string>
+    <string name="xl_size_label">Extra Large</string>
+    <string name="bacon_topping">Bacon</string>
+    <string name="ban_pep_topping">Banana Peppers</string>
+    <string name="chicken_topping">Grilled Chicken</string>
+    <string name="beef_topping">Ground Beef</string>
+    <string name="mush_topping">Mushroom</string>
+    <string name="pep_topping">Pepperoni</string>
+    <string name="cheese_topping">Extra Cheese</string>
+    <string name="default_cost_view">$ 0.00</string>
+</resources>
